@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Human-centric, warm stone palette overrides to replace cold tech slate */
+  --color-zinc-950: #0d0c0b;
+  --color-zinc-900: #141312;
+  --color-zinc-800: #1f1d1b;
+  --color-zinc-700: #2a2724;
+  --color-zinc-600: #403c39;
+  --color-zinc-500: #5a534e;
+  --color-zinc-400: #807770;
+  --color-zinc-300: #aa9f96;
+  --color-zinc-200: #d5c9c0;
+  --color-zinc-100: #eae2dc;
+  --color-zinc-50: #faf8f6;
+
+  /* Softer warm rose/sunset gradients & accents instead of cold blue-violets */
+  --color-violet-500: #f43f5e;
+  --color-violet-600: #e11d48;
+  --color-violet-700: #be123c;
+  --color-violet-800: #9f1239;
+  --color-violet-900: #4c0519;
+  --color-violet-950: #270510;
+
+  --color-indigo-500: #f97316;
+  --color-indigo-600: #ea580c;
+  --color-indigo-700: #c2410c;
+  --color-indigo-800: #9a3412;
+  --color-indigo-900: #7c2d12;
+  --color-indigo-950: #3c0c00;
+}
+
+/* Compact layout and sizing global overrides for the "High Density" Theme */
+body {
+  background-color: #0d0c0b !important;
+  color: #eae2dc !important;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+/* Custom scrollbar styling for compact density */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0c0b;
+}
+::-webkit-scrollbar-thumb {
+  background: #1f1d1b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #e11d48;
+}
+
+/* Compact element paddings */
+.p-8, .p-10 {
+  padding: 1.25rem !important; /* 20px */
+}
+.p-6 {
+  padding: 0.875rem !important; /* 14px */
+}
+.p-5 {
+  padding: 0.75rem !important; /* 12px */
+}
+.px-6 {
+  padding-left: 1rem !important;
+  padding-right: 1rem !important;
+}
+.py-24 {
+  padding-top: 3.5rem !important;
+  padding-bottom: 3.5rem !important;
+}
+.py-16 {
+  padding-top: 2.5rem !important;
+  padding-bottom: 2.5rem !important;
+}
+
+/* Compact margins and space helpers */
+.space-y-8 > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 1.25rem !important;
+}
+.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 1rem !important;
+}
+.space-y-5 > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 0.75rem !important;
+}
+.gap-8 {
+  gap: 1.25rem !important;
+}
+.gap-6 {
+  gap: 0.875rem !important;
+}
+.gap-4 {
+  gap: 0.625rem !important;
+}
+
+/* Condensed grid row configurations */
+.auto-rows-fr {
+  grid-auto-rows: minmax(0, 1fr) !important;
+}
+
+/* Softer rounded corners for a premium, human-centric organic feel */
+.rounded-3xl {
+  border-radius: 20px !important;
+}
+.rounded-2xl {
+  border-radius: 16px !important;
+}
+.rounded-xl {
+  border-radius: 12px !important;
+}
+.rounded-lg {
+  border-radius: 8px !important;
+}
+.rounded-md {
+  border-radius: 6px !important;
+}
+
+/* Subtle warm, organic drop shadows for depth on dark background */
+.shadow-2xl {
+  box-shadow: 0 25px 50px -12px rgba(13, 12, 11, 0.6) !important;
+}
+.shadow-xl {
+  box-shadow: 0 12px 24px -10px rgba(13, 12, 11, 0.45), 0 4px 12px -4px rgba(13, 12, 11, 0.25) !important;
+}
+.shadow-lg {
+  box-shadow: 0 8px 16px -6px rgba(13, 12, 11, 0.35), 0 2px 6px -2px rgba(13, 12, 11, 0.15) !important;
+}
+.shadow-md {
+  box-shadow: 0 4px 10px -3px rgba(13, 12, 11, 0.25), 0 1px 4px -1px rgba(13, 12, 11, 0.1) !important;
+}
+.shadow-sm {
+  box-shadow: 0 1px 2px 0 rgba(13, 12, 11, 0.15) !important;
+}
+
+/* Condensed typography scale */
+h1 {
+  font-size: 2rem !important; /* reduced for high density screen use */
+  line-height: 1.2 !important;
+}
+.text-5xl, .text-8xl {
+  font-size: 2.5rem !important;
+  line-height: 1.1 !important;
+}
+h2 {
+  font-size: 1.5rem !important;
+}
+h3 {
+  font-size: 1.15rem !important;
+}
+p, .text-lg, .text-2xl, .text-zinc-400 {
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+}
+.text-zinc-400 {
+  color: #8591B0 !important;
+}
+
+/* Form elements fine-tuning */
+input, select, textarea {
+  padding-top: 0.375rem !important;
+  padding-bottom: 0.375rem !important;
+  padding-left: 0.625rem !important;
+  padding-right: 0.625rem !important;
+  font-size: 12px !important;
+  border-radius: 4px !important;
+  background-color: #060709 !important;
+  border-color: #1C202B !important;
+}
+
+/* Table rows high-density */
+th {
+  padding-top: 0.375rem !important;
+  padding-bottom: 0.375rem !important;
+  padding-left: 0.5rem !important;
+  padding-right: 0.5rem !important;
+  font-size: 10px !important;
+  color: #5C6782 !important;
+  text-transform: uppercase;
+}
+td {
+  padding-top: 0.375rem !important;
+  padding-bottom: 0.375rem !important;
+  padding-left: 0.5rem !important;
+  padding-right: 0.5rem !important;
+  font-size: 11px !important;
+}
+
+/* Button sizing */
+button, .btn {
+  padding-top: 0.375rem !important;
+  padding-bottom: 0.375rem !important;
+  padding-left: 0.75rem !important;
+  padding-right: 0.75rem !important;
+  font-size: 11px !important;
+}
+button.px-10.py-4 {
+  padding: 0.625rem 1.25rem !important;
+  font-size: 13px !important;
+}
+
+/* Navigation items adjustment */
+nav.h-16 {
+  height: 3.25rem !important;
+}
+
+/* Glass panel modifications */
+.glass-panel {
+  background: rgba(13, 15, 19, 0.7) !important;
+  backdrop-filter: blur(10px);
+}

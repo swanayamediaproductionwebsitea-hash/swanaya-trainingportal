@@ -1,0 +1,6 @@
+{
+  "name": "Swanaya Ads Trainer Portal",
+  "description": "A human-centric digital advertising trainer portal by SWANAYA MEDIA ENTERPRISES featuring warm aesthetics, soft typography, a high-density workspace, and sandboxed simulation environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
